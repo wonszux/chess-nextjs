@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { NavigationMenuComponent } from "@/app/components/NavigationMenu";
+import { NavigationMenuComponent } from "@/app/components/navigationMenu/NavigationMenu";
+
+//app\components\navigationMenu\NavigationMenu.tsx
+
 import "./globals.css";
 
 const geistSans = Geist({
