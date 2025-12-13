@@ -1,4 +1,3 @@
-import { Button } from "@/app/components/ui/button";
 import ChessBoard from "@/app/components/chessBoard/ChessBoard";
 
 export default function Home() {

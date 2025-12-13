@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { NavigationMenuComponent } from "@/app/components/navigationMenu/NavigationMenu";
-
-//app\components\navigationMenu\NavigationMenu.tsx
+import { SearchBar } from "@/app/components/searchBar/SearchBar";
 
 import "./globals.css";
 
@@ -31,7 +30,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <NavigationMenuComponent />
+        <div className="flex flex-row justify-center items-center">
+          <NavigationMenuComponent />{" "}
+        </div>
+
         {children}
       </body>
     </html>

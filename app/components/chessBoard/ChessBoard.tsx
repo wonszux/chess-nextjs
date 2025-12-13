@@ -14,16 +14,32 @@ export default function ChessBoard() {
     .fill(null)
     .map((x, i) => String.fromCharCode(97 + i));
 
+  const Board = () => {
+    return (
+      <div className="grid grid-cols-8">
+        {rows.map((row, i) =>
+          cols.map((col, j) => {
+            const xmark = i === 7 ? col : "";
+            const ymark = j === 0 ? row : "";
+
+            return (
+              <div
+                key={`${row}-${col}`}
+                className={`w-24 h-24  ${getColor(i, j)}`}
+              >
+                {xmark}
+                {ymark}
+              </div>
+            );
+          })
+        )}
+      </div>
+    );
+  };
+
   return (
-    <div className="grid grid-cols-8">
-      {rows.map((row, i) =>
-        cols.map((col, j) => (
-          <div key={`${row}-${col}`} className={`w-24 h-24 ${getColor(i, j)}`}>
-            {row}
-            {col}
-          </div>
-        ))
-      )}
+    <div>
+      <Board />
     </div>
   );
 }
