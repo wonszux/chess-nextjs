@@ -16,7 +16,7 @@ export default function ChessBoard() {
 
   const Board = () => {
     return (
-      <div className="grid grid-cols-8">
+      <div className="grid grid-cols-8 grid-rows-8 h-full w-full">
         {rows.map((row, i) =>
           cols.map((col, j) => {
             const xmark = i === 7 ? col : "";
@@ -25,7 +25,7 @@ export default function ChessBoard() {
             return (
               <div
                 key={`${row}-${col}`}
-                className={`w-24 h-24  ${getColor(i, j)}`}
+                className={`${getColor(i, j)}`}
               >
                 {xmark}
                 {ymark}
@@ -38,7 +38,7 @@ export default function ChessBoard() {
   };
 
   return (
-    <div>
+    <div className="h-full">
       <Board />
     </div>
   );
